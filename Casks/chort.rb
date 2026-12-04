@@ -1,10 +1,10 @@
 cask "chort" do
-  version "0.1.5"
-  sha256 "15f657be6d6afba7ffa1e126a6825ca58743c254beebce4950f295a4c2667503"
+  version "0.1.16"
+  sha256 "61a663cb7368495c419d417ed484bedd4ece7b9b37781b88b873aa5db4f408bf"
 
-  url "https://github.com/deeflect/chort/releases/download/v#{version}/chort-#{version}-mac-arm64.dmg" 
+  url "https://github.com/deeflect/chort/releases/download/v#{version}/chort-#{version}-mac-arm64.dmg"
   name "chort"
-  desc "Local HTML and CSS design canvas driven by coding agents over MCP"
+  desc "Open-source local HTML and CSS design canvas for coding agents over MCP"
   homepage "https://chort.design/"
 
   livecheck do
