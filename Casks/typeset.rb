@@ -1,6 +1,6 @@
 cask "typeset" do
-  version "1.1.0"
-  sha256 "ae45fa6a5ba4000dd581ef3bd119a0649d7244d5a94f24c497556a6c7ba3a324"
+  version "1.1.1"
+  sha256 "869786d85e84b058843d365c967f1ed1b7ae809dacf2bff638a75ffa2ba6af43"
 
   url "https://github.com/deeflect/typeset/releases/download/v#{version}/Typeset-#{version}.dmg"
   name "Typeset"
