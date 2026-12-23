@@ -1,6 +1,6 @@
 cask "chort" do
-  version "0.2.0"
-  sha256 "b434a34d960577f1099ee16accb859f0ad6dd8e333b2cc0b977fb30226f77f3d"
+  version "0.2.1"
+  sha256 "38b509e129be17d5cab5fa6d66a030dfa322b4184995f7902db1b6e6d0c2148e"
 
   url "https://github.com/deeflect/chort/releases/download/v#{version}/chort-#{version}-mac-arm64.dmg"
   name "chort"
